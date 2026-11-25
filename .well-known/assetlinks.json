@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hensu.chessmaster",
+      "sha256_cert_fingerprints": [
+        "1F:C6:D0:12:50:34:24:A5:40:95:7B:55:AB:F0:9B:2E:C4:2E:45:3D:95:DF:78:74:F6:D1:2B:16:DF:2A:A9:30"
+      ]
+    }
+  }
+]

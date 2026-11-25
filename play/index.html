@@ -44,7 +44,7 @@ ol { text-align:left; color:var(--muted); padding-left:22px; margin-top:28px; }
 <a class="btn primary" href="https://apps.apple.com/app/id6790178402">Get Chess AI — free</a>
 <a class="btn secondary" id="open" href="chessmaster://play">I have the app — open the game</a>
 <ol>
-<li>Install Chess AI from the App Store.</li>
+<li>Install Chess AI from the <span id="store">App Store</span>.</li>
 <li>Go back to your messages and tap the invite link again — the game opens in the app.</li>
 <li>Or open the app, tap <b>Play a Friend</b> and enter the code.</li>
 </ol>
@@ -55,9 +55,14 @@ ol { text-align:left; color:var(--muted); padding-left:22px; margin-top:28px; }
     document.getElementById("code").textContent = code;
     document.getElementById("open").href = "chessmaster://play?g=" + code;
   }
+  var android = /Android/i.test(navigator.userAgent);
+  if (android) {
+    document.querySelector('.primary').href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster";
+    document.getElementById("store").textContent = "Google Play";
+  }
   gtag('event', 'invite_page_viewed', { has_code: code ? 'true' : 'false' });
   document.querySelector('.primary').addEventListener('click', function () {
-    gtag('event', 'invite_appstore_clicked');
+    gtag('event', android ? 'invite_playstore_clicked' : 'invite_appstore_clicked');
   });
   document.getElementById('open').addEventListener('click', function () {
     gtag('event', 'invite_open_app_clicked');

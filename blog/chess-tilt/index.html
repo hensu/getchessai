@@ -21,8 +21,11 @@
   gtag('js', new Date());
   gtag('config', 'G-8JG1S0FTK3', { page_title: "Blog: chess tilt" });
   document.addEventListener('click', function (e) {
-    var a = e.target.closest('a[href*="apps.apple.com"]');
+    var a = e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]');
     if (a) gtag('event', 'blog_appstore_clicked', { post: "Blog: chess tilt" });
+  });
+  if (/Android/i.test(navigator.userAgent)) document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) { a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; });
   });
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Chess tilt: how to stop a losing streak", "description": "Tilt turns one loss into ten. How to tell a normal losing streak from tilt, a simple stopping rule, and what to do instead of clicking New Game.", "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@type": "Organization", "name": "Chess AI"}, "publisher": {"@type": "Organization", "name": "Hensu LLC", "logo": {"@type": "ImageObject", "url": "https://getchessai.com/assets/icon.png"}}, "mainEntityOfPage": "https://getchessai.com/blog/chess-tilt/", "image": "https://getchessai.com/assets/shot-analysis.png"}</script>
@@ -75,7 +78,7 @@
 <aside class="appcta">
   <img src="/assets/icon.png" alt="">
   <div>
-    <strong>Chess AI for iPhone</strong>
+    <strong>Chess AI for iPhone and Android</strong>
     <p>Play an opponent that adapts to your level, then see every mistake explained. Unlimited free game review; AI coaching with a 7-day free trial.</p>
   </div>
   <a class="cta" href="https://apps.apple.com/app/id6790178402">Download free</a>
@@ -91,7 +94,7 @@
 <aside class="appcta">
   <img src="/assets/icon.png" alt="">
   <div>
-    <strong>Chess AI for iPhone</strong>
+    <strong>Chess AI for iPhone and Android</strong>
     <p>Play an opponent that adapts to your level, then see every mistake explained. Unlimited free game review; AI coaching with a 7-day free trial.</p>
   </div>
   <a class="cta" href="https://apps.apple.com/app/id6790178402">Download free</a>

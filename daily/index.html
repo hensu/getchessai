@@ -21,7 +21,10 @@
   gtag('js', new Date());
   gtag('config', 'G-8JG1S0FTK3', { page_title: 'Daily' });
   document.addEventListener('click', function (e) {
-    if (e.target.closest('a[href*="apps.apple.com"]')) gtag('event', 'daily_appstore_clicked');
+    if (e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]')) gtag('event', 'daily_appstore_clicked');
+  });
+  if (/Android/i.test(navigator.userAgent)) document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) { a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; });
   });
 </script>
 <style>
@@ -50,7 +53,7 @@
   <div class="squares" aria-hidden="true">🟥🟩 🔥</div>
   <p class="lede">A friend just shared their result. Solve today's puzzle in Chess AI, see how you compare, and keep your streak going.</p>
   <a class="cta big" href="https://apps.apple.com/app/id6790178402?ct=daily&amp;mt=8">Play today's puzzle</a>
-  <p style="color:var(--muted);font-size:14px">Free on iPhone</p>
+  <p style="color:var(--muted);font-size:14px">Free on iPhone and Android</p>
   <div class="shot"><img src="/assets/shot-puzzle.png" alt="A chess puzzle in Chess AI"></div>
   <div class="steps">
     <h2>How it works</h2>

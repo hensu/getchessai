@@ -39,7 +39,7 @@ HEAD = """<!DOCTYPE html>
     if (a) gtag('event', 'blog_appstore_clicked', {{ post: {ga_title} }});
   }});
   if (/Android/i.test(navigator.userAgent)) document.addEventListener('DOMContentLoaded', function () {{
-    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) {{ a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; }});
+    document.querySelectorAll('a:not(.badge)[href*="apps.apple.com"]').forEach(function (a) {{ a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; }});
   }});
 </script>
 {jsonld}
@@ -76,7 +76,7 @@ CTA = """<aside class="appcta">
     <strong>Chess AI for iPhone and Android</strong>
     <p>Play an opponent that adapts to your level, then see every mistake explained. Unlimited free game review; AI coaching with a 7-day free trial.</p>
   </div>
-  <a class="cta" href="{app}">Download free</a>
+  <span class="badges"><a class="badge" href="{app}"><img src="/assets/badge-app-store.svg" alt="Download on the App Store" width="132" height="44"></a><a class="badge" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster"><img src="/assets/badge-google-play.png" alt="Get it on Google Play" width="148" height="44"></a></span>
 </aside>
 """
 

@@ -30,6 +30,9 @@ p { color:var(--muted); margin:8px 0; }
   border:1px solid var(--line); border-radius:14px; padding:16px; margin:24px 0 8px; }
 .btn { display:block; padding:15px; border-radius:14px; font-weight:700; text-decoration:none; margin-top:14px; }
 .primary { background:var(--green); color:#14100D; }
+.badges { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:22px 0 4px; }
+.badge { display:inline-flex; line-height:0; }
+.badge img { height:52px; width:auto; display:block; }
 .secondary { border:1px solid var(--line); color:var(--ink); }
 ol { text-align:left; color:var(--muted); padding-left:22px; margin-top:28px; }
 </style>
@@ -41,7 +44,7 @@ ol { text-align:left; color:var(--muted); padding-left:22px; margin-top:28px; }
 <p>Your friend is waiting to play you live on Chess AI.</p>
 <div class="code" id="code">——————</div>
 <p>Game code</p>
-<a class="btn primary" href="https://apps.apple.com/app/id6790178402">Get Chess AI — free</a>
+<p class="badges"><a class="badge" id="ios" href="https://apps.apple.com/app/id6790178402"><img src="../assets/badge-app-store.svg" alt="Download on the App Store" width="156" height="52"></a><a class="badge" id="gp" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster"><img src="../assets/badge-google-play.png" alt="Get it on Google Play" width="175" height="52"></a></p>
 <a class="btn secondary" id="open" href="chessmaster://play">I have the app — open the game</a>
 <ol>
 <li>Install Chess AI from the <span id="store">App Store</span>.</li>
@@ -57,13 +60,12 @@ ol { text-align:left; color:var(--muted); padding-left:22px; margin-top:28px; }
   }
   var android = /Android/i.test(navigator.userAgent);
   if (android) {
-    document.querySelector('.primary').href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster";
+    document.querySelector('.badges').appendChild(document.getElementById('ios'));
     document.getElementById("store").textContent = "Google Play";
   }
   gtag('event', 'invite_page_viewed', { has_code: code ? 'true' : 'false' });
-  document.querySelector('.primary').addEventListener('click', function () {
-    gtag('event', android ? 'invite_playstore_clicked' : 'invite_appstore_clicked');
-  });
+  document.getElementById('ios').addEventListener('click', function () { gtag('event', 'invite_appstore_clicked'); });
+  document.getElementById('gp').addEventListener('click', function () { gtag('event', 'invite_playstore_clicked'); });
   document.getElementById('open').addEventListener('click', function () {
     gtag('event', 'invite_open_app_clicked');
   });

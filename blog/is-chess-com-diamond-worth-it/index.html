@@ -25,7 +25,7 @@
     if (a) gtag('event', 'blog_appstore_clicked', { post: "Blog: chess.com diamond" });
   });
   if (/Android/i.test(navigator.userAgent)) document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) { a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; });
+    document.querySelectorAll('a:not(.badge)[href*="apps.apple.com"]').forEach(function (a) { a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; });
   });
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is Chess.com Diamond worth it?", "description": "Who gets real value from a Chess.com Diamond membership, who doesn't, and the free and cheaper alternatives for game review and coaching.", "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@type": "Organization", "name": "Chess AI"}, "publisher": {"@type": "Organization", "name": "Hensu LLC", "logo": {"@type": "ImageObject", "url": "https://getchessai.com/assets/icon.png"}}, "mainEntityOfPage": "https://getchessai.com/blog/is-chess-com-diamond-worth-it/", "image": "https://getchessai.com/assets/shot-analysis.png"}</script>
@@ -88,7 +88,7 @@
     <strong>Chess AI for iPhone and Android</strong>
     <p>Play an opponent that adapts to your level, then see every mistake explained. Unlimited free game review; AI coaching with a 7-day free trial.</p>
   </div>
-  <a class="cta" href="https://apps.apple.com/app/id6790178402">Download free</a>
+  <span class="badges"><a class="badge" href="https://apps.apple.com/app/id6790178402"><img src="/assets/badge-app-store.svg" alt="Download on the App Store" width="132" height="44"></a><a class="badge" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster"><img src="/assets/badge-google-play.png" alt="Get it on Google Play" width="148" height="44"></a></span>
 </aside>
 
 
@@ -104,7 +104,7 @@
     <strong>Chess AI for iPhone and Android</strong>
     <p>Play an opponent that adapts to your level, then see every mistake explained. Unlimited free game review; AI coaching with a 7-day free trial.</p>
   </div>
-  <a class="cta" href="https://apps.apple.com/app/id6790178402">Download free</a>
+  <span class="badges"><a class="badge" href="https://apps.apple.com/app/id6790178402"><img src="/assets/badge-app-store.svg" alt="Download on the App Store" width="132" height="44"></a><a class="badge" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster"><img src="/assets/badge-google-play.png" alt="Get it on Google Play" width="148" height="44"></a></span>
 </aside>
 </main>
 <footer>

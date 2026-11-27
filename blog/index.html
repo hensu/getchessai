@@ -25,7 +25,7 @@
     if (a) gtag('event', 'blog_appstore_clicked', { post: "Blog" });
   });
   if (/Android/i.test(navigator.userAgent)) document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) { a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; });
+    document.querySelectorAll('a:not(.badge)[href*="apps.apple.com"]').forEach(function (a) { a.href = "https://play.google.com/store/apps/details?id=com.hensu.chessmaster"; });
   });
 </script>
 

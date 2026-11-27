@@ -51,3 +51,9 @@ nav .links a { text-decoration: none; color: var(--muted); font-size: 15px; }
 footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; gap: 20px; flex-wrap: wrap; }
 footer a { color: var(--muted); text-decoration: none; }
+
+.badges { display: inline-flex; gap: 12px; flex-wrap: wrap; align-items: center; justify-content: center; }
+.badge { display: inline-flex; line-height: 0; }
+.badge:hover { opacity: .9; }
+.badge img, .appcta .badge img { height: 48px; width: auto; border-radius: 0; display: block; }
+.appcta .badge img { height: 44px; }

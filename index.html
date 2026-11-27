@@ -9,6 +9,17 @@
 <meta property="og:description" content="Play an opponent that adapts to you. Get coaching on every mistake.">
 <meta property="og:image" content="https://getchessai.com/assets/shot-analysis.png">
 <link rel="icon" href="assets/icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXQQ2NG3Z0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QXQQ2NG3Z0', { page_title: 'Home' });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+    if (a) gtag('event', a.href.indexOf('play.google.com') > 0 ? 'home_playstore_clicked' : 'home_appstore_clicked');
+  });
+</script>
 <link rel="apple-touch-icon" href="assets/icon.png">
 <style>
 :root {

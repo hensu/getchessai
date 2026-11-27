@@ -55,12 +55,9 @@ nav .links a:hover { color: var(--ink); }
 .hero p.lede { font-size: 21px; color: var(--muted); max-width: 34ch; margin: 22px 0 30px; }
 .hero .actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .hero .actions .sub { color: var(--muted); font-size: 14px; }
-.bigcta { background: var(--green); color: #101408; font-weight: 800; font-size: 18px;
-  padding: 16px 30px; border-radius: 999px; text-decoration: none;
-  box-shadow: 0 12px 40px rgba(127,184,74,.25); }
-.bigcta:hover { background: #8fca58; }
-.bigcta.alt { background: transparent; color: var(--cream); border: 1px solid var(--cream); box-shadow: none; }
-.bigcta.alt:hover { background: rgba(255,255,255,.06); }
+.badge { display: inline-flex; line-height: 0; border-radius: 10px; transition: transform .15s, opacity .15s; }
+.badge:hover { transform: translateY(-1px); opacity: .9; }
+.badge img { height: 56px; width: auto; display: block; }
 .finale p { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
 
 /* Phone frame */
@@ -151,8 +148,8 @@ footer .spacer { margin-left: auto; }
       <h1>Every game<br>makes you <em>better.</em></h1>
       <p class="lede">Play an opponent that adapts to you — then get real coaching on every mistake. Chess AI is the coach in your pocket.</p>
       <div class="actions">
-        <a class="bigcta" href="https://apps.apple.com/app/id6790178402">Download on the App&nbsp;Store</a>
-        <a class="bigcta alt" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster">Get it on Google&nbsp;Play</a>
+        <a class="badge" href="https://apps.apple.com/app/id6790178402"><img src="assets/badge-app-store.svg" alt="Download on the App Store" width="168" height="56"></a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster"><img src="assets/badge-google-play.png" alt="Get it on Google Play" width="188" height="56"></a>
         <span class="sub">Free to play · iPhone and Android</span>
       </div>
     </div>
@@ -210,7 +207,7 @@ footer .spacer { margin-left: auto; }
 
 <div class="finale">
   <h2>Your next game is a lesson.</h2>
-  <p><a class="bigcta" href="https://apps.apple.com/app/id6790178402">Get Chess AI for iPhone</a> <a class="bigcta alt" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster">Get it on Google&nbsp;Play</a></p>
+  <p><a class="badge" href="https://apps.apple.com/app/id6790178402"><img src="assets/badge-app-store.svg" alt="Download on the App Store" width="168" height="56"></a> <a class="badge" href="https://play.google.com/store/apps/details?id=com.hensu.chessmaster"><img src="assets/badge-google-play.png" alt="Get it on Google Play" width="188" height="56"></a></p>
 </div>
 
 <footer>
